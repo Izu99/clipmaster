@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# Launcher: runs the package from wherever this script lives.
+DIR="$(cd "$(dirname "$(readlink -f "$0")")" && pwd)"
+exec env PYTHONPATH="$DIR${PYTHONPATH:+:$PYTHONPATH}" python3 -m clipmaster "$@"

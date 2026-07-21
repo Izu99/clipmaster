@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <title>ClipMaster</title>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%"   stop-color="#6366F1"/>
+      <stop offset="55%"  stop-color="#7C5CF0"/>
+      <stop offset="100%" stop-color="#9333EA"/>
+    </linearGradient>
+    <linearGradient id="sheet" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%"   stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#EEF2FF"/>
+    </linearGradient>
+  </defs>
+
+  <!-- app tile -->
+  <rect width="512" height="512" rx="114" fill="url(#bg)"/>
+
+  <!-- history sheet stacked behind -->
+  <rect x="166" y="128" width="214" height="236" rx="24" fill="#FFFFFF" opacity="0.26"/>
+
+  <!-- clipboard body -->
+  <rect x="138" y="150" width="214" height="236" rx="24" fill="url(#sheet)"/>
+
+  <!-- clamp -->
+  <rect x="200" y="122" width="90" height="54" rx="20" fill="#C7D2FE"/>
+  <rect x="216" y="138" width="58" height="22" rx="11" fill="#FFFFFF"/>
+
+  <!-- history entries -->
+  <rect x="176" y="226" width="138" height="20" rx="10" fill="#6366F1"/>
+  <rect x="176" y="272" width="110" height="20" rx="10" fill="#A5B4FC"/>
+  <rect x="176" y="318" width="82"  height="20" rx="10" fill="#C7D2FE"/>
+</svg>

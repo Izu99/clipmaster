@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+  <title>ClipMaster (symbolic)</title>
+  <!-- Monochrome tray glyph on a transparent background. #bebebe is the
+       symbolic-icon convention; GTK recolours it to the panel foreground. -->
+  <rect x="3.15" y="3.15" width="9.7" height="11.2" rx="1.9"
+        fill="none" stroke="#bebebe" stroke-width="1.3"/>
+  <rect x="5.6" y="1.5" width="4.8" height="3.2" rx="1.6" fill="#bebebe"/>
+  <g fill="#bebebe">
+    <rect x="5.4" y="7.15"  width="5.2" height="1.25" rx="0.62"/>
+    <rect x="5.4" y="9.55"  width="4.0" height="1.25" rx="0.62"/>
+    <rect x="5.4" y="11.95" width="2.8" height="1.25" rx="0.62"/>
+  </g>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <title>ClipMaster (paused)</title>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%"   stop-color="#8A8A92"/>
+      <stop offset="100%" stop-color="#5F5F68"/>
+    </linearGradient>
+    <linearGradient id="sheet" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%"   stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F1F1F3"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="512" height="512" rx="114" fill="url(#bg)"/>
+  <rect x="166" y="128" width="214" height="236" rx="24" fill="#FFFFFF" opacity="0.24"/>
+  <rect x="138" y="150" width="214" height="236" rx="24" fill="url(#sheet)"/>
+  <rect x="200" y="122" width="90" height="54" rx="20" fill="#D4D4D8"/>
+  <rect x="216" y="138" width="58" height="22" rx="11" fill="#FFFFFF"/>
+
+  <!-- pause glyph instead of history entries -->
+  <rect x="196" y="228" width="34" height="112" rx="17" fill="#6B7280"/>
+  <rect x="260" y="228" width="34" height="112" rx="17" fill="#9CA3AF"/>
+</svg>
